@@ -6,16 +6,39 @@
   I build practical, customizable software with a focus on performance and usability.
 </div>
 
-## Projects
+## 🍚 RiceBowl
 
-- **🍚 [RiceBowl](https://github.com/CopyPasteUser/Ricebowl)** — Modular Linux desktop styles for XFCE/X11, an experimental labwc/Wayland environment with tested live style switching, Rice Creator, RiceShot and RiceClip. *Python · GTK · Rust*
-- **📁 [RiceField](https://github.com/CopyPasteUser/Ricefield)** — **v1.0.0** Rust file manager with seven desktop styles, tabs, split view, previews, guarded file operations and an opt-in XDG FileChooser integration in development. *Rust · egui*
-- **📊 [Taskotto](https://github.com/CopyPasteUser/Taskotto)** — **v1.0.0** Rust process manager and system monitor with customizable RicePack interfaces. *Rust · Linux*
-- **🍷 [RiceWine](https://github.com/CopyPasteUser/Ricewine)** — Rust Wine/Proton application and prefix manager with seven desktop styles, backups and diagnostics. **3.0 alpha; real-world acceptance pending.** *Rust · Linux*
-- **🎬 [DubSync Studio](https://github.com/CopyPasteUser/dubsync-studio)** — Visually align multilingual video editions and safely export MKVs with optional subtitle tracks. *Python · PySide6 · FFmpeg*
-- **🖧 Satella OS** *(private)* — Self-hosted homelab administration and service management.
+**[RiceBowl](https://github.com/CopyPasteUser/Ricebowl)** is a light Wayland desktop built around labwc that can look and
+behave like the OS you miss. Four rices, each with its own panels, menus, dialogs and settings.
+**Preview 0.10, not a finished 1.0.** *Rust · Python · GTK*
 
-Each repository has its own installation guide, current status and roadmap.
+| Win10 | XP Luna |
+| :---: | :---: |
+| [![RiceBowl with the Win10 rice](https://raw.githubusercontent.com/CopyPasteUser/Ricebowl/main/screenshots/readme/win10-desktop-20261222.webp)](https://github.com/CopyPasteUser/Ricebowl) | [![RiceBowl with the XP Luna rice](https://raw.githubusercontent.com/CopyPasteUser/Ricebowl/main/screenshots/readme/luna-desktop-20261222.webp)](https://github.com/CopyPasteUser/Ricebowl) |
+| **Meridian** | **Phantom** |
+| [![RiceBowl with the Meridian rice](https://raw.githubusercontent.com/CopyPasteUser/Ricebowl/main/screenshots/readme/meridian-desktop-20261222.webp)](https://github.com/CopyPasteUser/Ricebowl) | [![RiceBowl with the Phantom rice](https://raw.githubusercontent.com/CopyPasteUser/Ricebowl/main/screenshots/readme/phantom-desktop-20261222.webp)](https://github.com/CopyPasteUser/Ricebowl) |
+
+### The Riceware apps
+
+Small Rust apps that follow the active rice and also work without RiceBowl.
+
+| App | What it does |
+| :--- | :--- |
+| **[RiceField](https://github.com/CopyPasteUser/Ricefield)** | File manager and Open/Save dialog |
+| **[Taskotto](https://github.com/CopyPasteUser/Taskotto)** | Task manager and system monitor |
+| **[Ricepaper](https://github.com/CopyPasteUser/Ricepaper)** | Text editor |
+| **[RiceView](https://github.com/CopyPasteUser/Riceview)** | Image viewer |
+| **[RiceCalc](https://github.com/CopyPasteUser/Ricecalc)** | Calculator |
+| **[RiceBale](https://github.com/CopyPasteUser/Ricebale)** | Archive manager |
+| **[RiceSack](https://github.com/CopyPasteUser/Ricesack)** | Disk usage analyzer |
+
+## More projects
+
+- **🎬 [DubSync Studio](https://github.com/CopyPasteUser/dubsync-studio)** aligns multilingual video editions visually and
+  exports MKVs with optional subtitle tracks. *Python · PySide6 · FFmpeg*
+- **🖧 Satella OS** *(private)* handles self-hosted homelab administration and service management.
+
+Each public repository has its own installation guide and current status.
 
 ## GitHub activity
 
