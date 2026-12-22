@@ -10,7 +10,7 @@
 
 **[RiceBowl](https://github.com/CopyPasteUser/Ricebowl)** is a light Wayland desktop built around labwc that can look and
 behave like the OS you miss. Four rices, each with its own panels, menus, dialogs and settings.
-**Preview 0.10, not a finished 1.0.** *Rust · Python · GTK*
+**Version 1.0.** *Rust · Python · GTK*
 
 | Win10 | XP Luna |
 | :---: | :---: |
