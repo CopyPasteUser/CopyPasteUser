@@ -12,9 +12,9 @@
 behave like the OS you miss. Four rices, each with its own panels, menus, dialogs and settings.
 **Version 1.0.** *Rust · Python · GTK*
 
-| Win10 | XP Luna |
+| Cobalt | Luna |
 | :---: | :---: |
-| [![RiceBowl with the Win10 rice](https://raw.githubusercontent.com/CopyPasteUser/Ricebowl/main/screenshots/readme/win10-desktop-20261222.webp)](https://github.com/CopyPasteUser/Ricebowl) | [![RiceBowl with the XP Luna rice](https://raw.githubusercontent.com/CopyPasteUser/Ricebowl/main/screenshots/readme/luna-desktop-20261222.webp)](https://github.com/CopyPasteUser/Ricebowl) |
+| [![RiceBowl with the Cobalt rice](https://raw.githubusercontent.com/CopyPasteUser/Ricebowl/main/screenshots/readme/win10-desktop-20261222.webp)](https://github.com/CopyPasteUser/Ricebowl) | [![RiceBowl with the Luna rice](https://raw.githubusercontent.com/CopyPasteUser/Ricebowl/main/screenshots/readme/luna-desktop-20261222.webp)](https://github.com/CopyPasteUser/Ricebowl) |
 | **Meridian** | **Phantom** |
 | [![RiceBowl with the Meridian rice](https://raw.githubusercontent.com/CopyPasteUser/Ricebowl/main/screenshots/readme/meridian-desktop-20261222.webp)](https://github.com/CopyPasteUser/Ricebowl) | [![RiceBowl with the Phantom rice](https://raw.githubusercontent.com/CopyPasteUser/Ricebowl/main/screenshots/readme/phantom-desktop-20261222.webp)](https://github.com/CopyPasteUser/Ricebowl) |
 
